@@ -1,0 +1,33 @@
+### Python 虚拟环境
+venv/
+.venv/
+
+### Python 编译缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+### 分发和打包
+build/
+dist/
+*.egg-info/
+*.egg
+
+### 单元测试 / 覆盖率
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+### IDE / 编辑器
+.vscode/
+.idea/
+*.iml
+
+### 其他临时文件
+*.log
+*.tmp
+*.swp
+*.swo
+*.DS_Store
+
